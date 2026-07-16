@@ -26,11 +26,11 @@ Each module explicitly builds on the last — e.g., cosine similarity from Modul
 
 | # | Module | Covers |
 |---|--------|--------|
-| 1 | [Programming & Databases](./Module1_Programming_and_Databases.md) | Python for GenAI (functions, dicts/JSON, async/streaming, error handling, classes, `.env`/venv), SQL fundamentals (SELECT, WHERE, JOIN) |
-| 2 | [ML/DL Frameworks](./Module2_ML_DL_Frameworks.md) | NumPy, dot product → cosine similarity, embeddings, neural network basics, transformer/attention intuition, PyTorch & HuggingFace patterns |
-| 3 | [LLM Frameworks & Orchestration](./Module3_LLM_Frameworks_and_Orchestration.md) | Raw API calls, LangChain prompt templates & LCEL chains, memory/session isolation, agents & tool use, LangChain vs. LlamaIndex |
-| 4 | [Vector Databases](./Module4_Vector_Databases.md) | Naive vs. ANN search, HNSW, Pinecone/Weaviate/Qdrant/pgvector/Chroma/FAISS, full RAG pipelines, metadata filtering |
-| 5 | [Model Deployment & Fine-tuning](./Module5_Model_Deployment_and_Fine_tuning.md) | Fine-tuning vs. RAG vs. prompting, LoRA/PEFT, quantization, serving with FastAPI/vLLM/TGI, deployment economics |
+| 1 | [Programming & Databases](./module_1.ipynb) | Python for GenAI (functions, dicts/JSON, async/streaming, error handling, classes, `.env`/venv), SQL fundamentals (SELECT, WHERE, JOIN) |
+| 2 | [ML/DL Frameworks](./module_2.ipynb) | NumPy, dot product → cosine similarity, embeddings, neural network basics, transformer/attention intuition, PyTorch & HuggingFace patterns |
+| 3 | [LLM Frameworks & Orchestration](./module_3.ipynb) | Raw API calls, LangChain prompt templates & LCEL chains, memory/session isolation, agents & tool use, LangChain vs. LlamaIndex |
+| 4 | [Vector Databases](./module_4.ipynb) | Naive vs. ANN search, HNSW, Pinecone/Weaviate/Qdrant/pgvector/Chroma/FAISS, full RAG pipelines, metadata filtering |
+| 5 | [Model Deployment & Fine-tuning](./module_5.ipynb) | Fine-tuning vs. RAG vs. prompting, LoRA/PEFT, quantization, serving with FastAPI/vLLM/TGI, deployment economics |
 
 ## How to use these notes
 
